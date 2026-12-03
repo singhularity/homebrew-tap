@@ -4,6 +4,8 @@ class Migrataur < Formula
   version "0.8.10"
   license "Proprietary"
 
+  depends_on "singhularity/tap/indieprise-auth"
+
   on_macos do
     if Hardware::CPU.arm?
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.10/migrataur-v0.8.10-darwin-arm64.tar.gz"
@@ -25,6 +27,6 @@ class Migrataur < Formula
   end
 
   def install
-    bin.install Dir["*"]
+    bin.install Dir["*"].reject { |f| File.basename(f) == "indieprise-auth" }
   end
 end
