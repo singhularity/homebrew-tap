@@ -4,6 +4,8 @@ class Devsbill < Formula
   version "0.5.8"
   license "Proprietary"
 
+  depends_on "singhularity/tap/indieprise-auth"
+
   on_macos do
     if Hardware::CPU.arm?
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.8/devsbill-v0.5.8-darwin-arm64.tar.gz"
@@ -25,7 +27,7 @@ class Devsbill < Formula
   end
 
   def install
-    bin.install Dir["*"]
+    bin.install Dir["*"].reject { |f| File.basename(f) == "indieprise-auth" }
     bin.install_symlink "dbill" => "devsbill"
   end
 end
