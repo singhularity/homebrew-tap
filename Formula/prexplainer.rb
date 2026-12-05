@@ -17,7 +17,10 @@ class Prexplainer < Formula
   end
 
   on_linux do
-    if Hardware::CPU.intel?
+    if Hardware::CPU.arm?
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.11.7/prexplainer-v0.11.7-linux-arm64.tar.gz"
+      sha256 "79c97033ca82ba2a3d242cee1609a3e646c6892927190497b6b8073a09c643fd"
+    else
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.11.7/prexplainer-v0.11.7-linux-amd64.tar.gz"
       sha256 "5ac88a6cb33895916026d61a62a06ca10ac928684b87b54130e83b0bd518748e"
     end
