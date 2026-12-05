@@ -15,7 +15,10 @@ class Keepmesane < Formula
   end
 
   on_linux do
-    if Hardware::CPU.intel?
+    if Hardware::CPU.arm?
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.4.12/keepmesane-v0.4.12-linux-arm64.tar.gz"
+      sha256 "c2e18cc2eb7b131b59f16875ec130e7b08408a45a4a255d1a6fc008381823c2f"
+    else
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.4.12/keepmesane-v0.4.12-linux-amd64.tar.gz"
       sha256 "e10a0de205e258fa04ae8873602c37e835ea86d69aff5fb8d37973527aaf7394"
     end
