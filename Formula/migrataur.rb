@@ -17,7 +17,10 @@ class Migrataur < Formula
   end
 
   on_linux do
-    if Hardware::CPU.intel?
+    if Hardware::CPU.arm?
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.11/migrataur-v0.8.11-linux-arm64.tar.gz"
+      sha256 "9cdda82da57248c724878ccbe2452796eddf2f29b2d0d93c2f1dd16b23d62f78"
+    else
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.11/migrataur-v0.8.11-linux-amd64.tar.gz"
       sha256 "b8030da52277f5d71deb998ef33d01b5e9c242ff9fe1bc8a728af5b9c889cc41"
     end
