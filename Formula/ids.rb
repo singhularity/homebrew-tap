@@ -17,7 +17,10 @@ class Ids < Formula
   end
 
   on_linux do
-    if Hardware::CPU.intel?
+    if Hardware::CPU.arm?
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.5.14/ids-v0.5.14-linux-arm64.tar.gz"
+      sha256 "9712d87377044426cb46f0ee423ab59abcf2e27e7b412cfe0001390edca3bde8"
+    else
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.5.14/ids-v0.5.14-linux-amd64.tar.gz"
       sha256 "f270d52a4e2c14759b3701c3a666f74176e02a244a81734bd36ef2555adf447f"
     end
