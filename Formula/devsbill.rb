@@ -17,7 +17,10 @@ class Devsbill < Formula
   end
 
   on_linux do
-    if Hardware::CPU.intel?
+    if Hardware::CPU.arm?
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.9/devsbill-v0.5.9-linux-arm64.tar.gz"
+      sha256 "88ca4c46b2bfd97e8a0d5764a0adc582e32dd6f44d5ec73b03bbe6648bceff03"
+    else
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.9/devsbill-v0.5.9-linux-amd64.tar.gz"
       sha256 "7f667ddd17f7eb764c0cda298953fcd4e867e469e842945993bcfb5b92eacea7"
     end
