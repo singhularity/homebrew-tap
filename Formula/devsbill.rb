@@ -1,28 +1,28 @@
 class Devsbill < Formula
   desc "Multi-cloud cost tracker with IaC scanning"
   homepage "https://devsbill.com"
-  version "0.5.12"
+  version "0.5.13"
   license "Proprietary"
 
   depends_on "singhularity/tap/indieprise-auth"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.12/devsbill-v0.5.12-darwin-arm64.tar.gz"
-      sha256 "77a0376ff4665d37ff3a8eda1f1a25e136fd64c57920b657390c5853df245264"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.13/devsbill-v0.5.13-darwin-arm64.tar.gz"
+      sha256 "a9c8c743c5648869d39a73b84c6361716a0deaf274d69a008c2e8fa32c9f82fe"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.12/devsbill-v0.5.12-darwin-x64.tar.gz"
-      sha256 "cf5b23e0a21c5f0684f72464fdf7396c5a6383b73852729c8e282134880d07a5"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.13/devsbill-v0.5.13-darwin-x64.tar.gz"
+      sha256 "1c751955b6af1d9b4c23bcd95792e55d3b3034921a38c8feea8d893f8cffc045"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.12/devsbill-v0.5.12-linux-arm64.tar.gz"
-      sha256 "061ad0ecba93cf594a72d406b40e1c20e2c51b95e56f1dbb8f2b971a13bb5172"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.13/devsbill-v0.5.13-linux-arm64.tar.gz"
+      sha256 "45cb8eb965d20dcb9d33c5969f68b82a7ba07d3c09f26c8cc4ee5c289dc96226"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.12/devsbill-v0.5.12-linux-amd64.tar.gz"
-      sha256 "2ccbf8910eaff5a0f44e12bf5a700d1a4a02c7168b0b064e73e29f670be88e70"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.13/devsbill-v0.5.13-linux-amd64.tar.gz"
+      sha256 "63739ab86338baf8bee0416926be3d19006b73e860e0aa94ae36e097380a8bff"
     end
   end
 
