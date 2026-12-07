@@ -9,20 +9,20 @@ class Devsbill < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.12/devsbill-v0.5.12-darwin-arm64.tar.gz"
-      sha256 "7d87b4017b9d6462f71b411224fccc0e80bb99f1cad53723b34c1036c9de7fbf"
+      sha256 "77a0376ff4665d37ff3a8eda1f1a25e136fd64c57920b657390c5853df245264"
     else
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.12/devsbill-v0.5.12-darwin-x64.tar.gz"
-      sha256 "8d82d3752cb01dec3c12f406f634532892bf0f488a23e2824a788c5af13d18b4"
+      sha256 "cf5b23e0a21c5f0684f72464fdf7396c5a6383b73852729c8e282134880d07a5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.12/devsbill-v0.5.12-linux-arm64.tar.gz"
-      sha256 "3dbb642ec333fe32b467124ff18697708117b9cf6e0a859c410994181263d225"
+      sha256 "061ad0ecba93cf594a72d406b40e1c20e2c51b95e56f1dbb8f2b971a13bb5172"
     else
       url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/devsbill/v0.5.12/devsbill-v0.5.12-linux-amd64.tar.gz"
-      sha256 "54a78e6ef31c8fd5afafacec94ed20f0eaee991030c4fd9327390efc3f7e8cf2"
+      sha256 "2ccbf8910eaff5a0f44e12bf5a700d1a4a02c7168b0b064e73e29f670be88e70"
     end
   end
 
