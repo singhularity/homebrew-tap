@@ -1,28 +1,28 @@
 class Migrataur < Formula
   desc "3-tier code migration agent"
   homepage "https://migrataur.com"
-  version "0.8.22"
+  version "0.8.23"
   license "Proprietary"
 
   depends_on "singhularity/tap/indieprise-auth"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.22/migrataur-v0.8.22-darwin-arm64.tar.gz"
-      sha256 "295205fea65594b52d44730c002bae8e267c6605c4a9160e40722b7978fc8548"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.23/migrataur-v0.8.23-darwin-arm64.tar.gz"
+      sha256 "4ba0ff2fadd8f719c8027d52bccf039f81347db24f33131174783fe380cdcf2e"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.22/migrataur-v0.8.22-darwin-x64.tar.gz"
-      sha256 "3fb74804b97423ef660914a273f92f10ea8b389693402a30e168b23541fe0348"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.23/migrataur-v0.8.23-darwin-x64.tar.gz"
+      sha256 "c359a764d6944d6c6a6daabb87cacf0a2c308625236b65e639517fe40225841c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.22/migrataur-v0.8.22-linux-arm64.tar.gz"
-      sha256 "792e1c3d99886d3fa620b631b4e37331efd50e60c08f10a428ce6c8d63dcb53b"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.23/migrataur-v0.8.23-linux-arm64.tar.gz"
+      sha256 "cfa9a71e26ee6fd93b4b11ee7200866540b9f78bb63b26a3fc7d751be43c2260"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.22/migrataur-v0.8.22-linux-amd64.tar.gz"
-      sha256 "0a8951930c23e1bd9a20517ec63bad72066790af392118ea1ef7bd666841d042"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/migrataur/v0.8.23/migrataur-v0.8.23-linux-amd64.tar.gz"
+      sha256 "98e6a459f6a66057eee4d8b1d2a66fcd72e1f2ce5f4974fa5015e010cf1bae2f"
     end
   end
 
