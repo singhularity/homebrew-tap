@@ -1,28 +1,28 @@
 class Ids < Formula
   desc "Portfolio operations platform for serial builders"
   homepage "https://indieprise.com"
-  version "0.9.0"
+  version "0.10.0"
   license "Proprietary"
 
   depends_on "singhularity/tap/indieprise-auth"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.9.0/ids-v0.9.0-darwin-arm64.tar.gz"
-      sha256 "f088fca7c281136933eb929994fa5a7f9ac278d47ea760e2659ebb74b7aaeecf"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.10.0/ids-v0.10.0-darwin-arm64.tar.gz"
+      sha256 "7dbdc79589ca3bcf225fd1794e6f257cd1e58d5cf3b831cf5743fe925a1cf1d9"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.9.0/ids-v0.9.0-darwin-x64.tar.gz"
-      sha256 "19020579f512e7a4ec4987b4c8068c9dcbf2da2be3888f93f8d2f904e47fe682"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.10.0/ids-v0.10.0-darwin-x64.tar.gz"
+      sha256 "77bc858ac353e5eec1576faa97dbe836eb5a0d2f88534db9a2c8e0e0eb91f20c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.9.0/ids-v0.9.0-linux-arm64.tar.gz"
-      sha256 "2216230bdfb3af40fa3455fd6f277144148e590c592f50bb2cbfcc2560d73d68"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.10.0/ids-v0.10.0-linux-arm64.tar.gz"
+      sha256 "33f12551940c8c24e37426a9ca77db774e3a1d0f78aeb2fe6f0b32391c6443dd"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.9.0/ids-v0.9.0-linux-amd64.tar.gz"
-      sha256 "526bf01d29513197408943d2b0a547606a6dbf0f623497c85a729fac5e17752e"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/ids/v0.10.0/ids-v0.10.0-linux-amd64.tar.gz"
+      sha256 "9ec8a5e60a9704968c44e3d5452c350ddfc7c72a37b275a1fcb1b6d9f3bcd5a1"
     end
   end
 
