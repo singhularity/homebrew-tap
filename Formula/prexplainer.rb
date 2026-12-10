@@ -1,28 +1,25 @@
 class Prexplainer < Formula
   desc "Narrated PR and code walkthrough generator"
-  homepage "https://prexplainer.com"
-  version "0.12.0"
+  homepage "https://prexplainer.indieprise.com"
+  version "0.13.0"
   license "Proprietary"
 
   depends_on "singhularity/tap/indieprise-auth"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.12.0/prexplainer-v0.12.0-darwin-arm64.tar.gz"
-      sha256 "809ec0e83946b1f5962baf93496fd606108709506e7e73df1cba649001bfb6b3"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.13.0/prexplainer-v0.13.0-darwin-arm64.tar.gz"
+      sha256 "02baacd627fb260c35c9c4512651eef9cb7332b111a80f51a3d3894d23d3bc31"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.12.0/prexplainer-v0.12.0-darwin-x64.tar.gz"
-      sha256 "8ec9e8ba8c8cc54e1f65e68846608e0757090418c66220b2d81c2936afe45f0e"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.13.0/prexplainer-v0.13.0-darwin-x64.tar.gz"
+      sha256 "b87d9efde9608151423757a24e3c2054f8530048e2ed244cfadf2d204e211920"
     end
   end
 
   on_linux do
-    if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.12.0/prexplainer-v0.12.0-linux-arm64.tar.gz"
-      sha256 "308c380b06cf439ca6545269463d92d16bed174edd4b90fed55aa0fc0ef0b93c"
-    else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.12.0/prexplainer-v0.12.0-linux-amd64.tar.gz"
-      sha256 "7b596838a34d4f58f9e2cb2bb1b1b589ac875c7f6fcc348af4a442a0bac8eb1e"
+    if Hardware::CPU.intel?
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/prexplainer/v0.13.0/prexplainer-v0.13.0-linux-amd64.tar.gz"
+      sha256 "00ae55b990fb52fbcaf563885cf14808b1431bd0015af3339196ef8a5b9efa4d"
     end
   end
 
