@@ -1,28 +1,28 @@
 class Codescribe < Formula
   desc "Always-on repo watcher, commit journal, and automated code reviewer"
   homepage "https://indieprise.com"
-  version "0.3.0"
+  version "0.3.1"
   license "Proprietary"
 
   depends_on "singhularity/tap/indieprise-auth"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/codescribe/v0.3.0/codescribe-v0.3.0-darwin-arm64.tar.gz"
-      sha256 "0e76438b78877c4a2ea4b41d3941378bccb4a3c01ac30e37c40977d17844fbdf"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/codescribe/v0.3.1/codescribe-v0.3.1-darwin-arm64.tar.gz"
+      sha256 "59e33a39d6aa5f7c1a1672f57800d4ee6e9c1bf3e9fe3cac091e063f83c9ae9b"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/codescribe/v0.3.0/codescribe-v0.3.0-darwin-x64.tar.gz"
-      sha256 "18c7aee5b3a402a28145bf6a38693366b4f4931bdaf01f5c802edc66a7592ea4"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/codescribe/v0.3.1/codescribe-v0.3.1-darwin-x64.tar.gz"
+      sha256 "9fd0b86c6f9a8afd2155c318ed25c212695866138f4014cf6993470dffe4032b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/codescribe/v0.3.0/codescribe-v0.3.0-linux-arm64.tar.gz"
-      sha256 "cda14390b22d66d2d927c4ab728fc59525569a35874238942ada3c1754080f41"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/codescribe/v0.3.1/codescribe-v0.3.1-linux-arm64.tar.gz"
+      sha256 "7c4126cf4a6ed2fd2d6c626100411b0f571003404f7700003317edf415a04085"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/codescribe/v0.3.0/codescribe-v0.3.0-linux-amd64.tar.gz"
-      sha256 "73d88e000e1ed2be01e0fa740467e7742ee34a7650f2d4ec1cad5c7d3aedc1e0"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/codescribe/v0.3.1/codescribe-v0.3.1-linux-amd64.tar.gz"
+      sha256 "d14baeae7997d7867c39ee52515963d468df2e81798a0d32c810d33ba0dd45d2"
     end
   end
 
