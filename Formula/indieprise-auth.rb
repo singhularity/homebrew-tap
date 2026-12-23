@@ -1,26 +1,26 @@
 class IndiepriseAuth < Formula
   desc "Shared credential and keychain CLI for Indieprise tools"
   homepage "https://indieprise.com"
-  version "0.6.4"
+  version "0.6.5"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/indieprise-auth/v0.6.4/indieprise-auth-v0.6.4-darwin-arm64.tar.gz"
-      sha256 "da6e9c9d132ed190e72d2602a262a4e67d6e598c6af8f0d2f462a199884ab52f"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/indieprise-auth/v0.6.5/indieprise-auth-v0.6.5-darwin-arm64.tar.gz"
+      sha256 "f2089b7a05e5c8642ec3907332febe38b9e293ebc950ba90af1ba0203e96799f"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/indieprise-auth/v0.6.4/indieprise-auth-v0.6.4-darwin-x64.tar.gz"
-      sha256 "e725e680934b984f0c68c82a54ac7e40033817cddb8c2c2941efa1456318cdcd"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/indieprise-auth/v0.6.5/indieprise-auth-v0.6.5-darwin-x64.tar.gz"
+      sha256 "3eece6afb7cf47ecb0f09a88ad041bcd238beba6d63aab0138cd9b486c3df69e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/indieprise-auth/v0.6.4/indieprise-auth-v0.6.4-linux-arm64.tar.gz"
-      sha256 "065467d3716945a46e575fca3e5a9a13d9f2fe2fb4a05242542190818c16f195"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/indieprise-auth/v0.6.5/indieprise-auth-v0.6.5-linux-arm64.tar.gz"
+      sha256 "846d8bb763b01b7ce4279ec7e75ca59ce27fb1a92ab2f5a4049b42cbe11e961a"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/indieprise-auth/v0.6.4/indieprise-auth-v0.6.4-linux-amd64.tar.gz"
-      sha256 "69c0e01329daaf238991d7f4304b4014ef488370a67f4a196bca236af459806d"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/indieprise-auth/v0.6.5/indieprise-auth-v0.6.5-linux-amd64.tar.gz"
+      sha256 "d7b866cb184b070d6062b6e4b7058a42fbbef14994003b6aa1ba9b989e469ed1"
     end
   end
 
