@@ -1,26 +1,26 @@
 class Keepmesane < Formula
   desc "Multi-agent coding session tracker and approval gateway"
   homepage "https://indieprise.com"
-  version "0.5.4"
+  version "0.5.5"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.5.4/keepmesane-v0.5.4-darwin-arm64.tar.gz"
-      sha256 "db70276ecb36892b1fe8d81f9e613c435ac9938453d53da64b95e7dc2081241f"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.5.5/keepmesane-v0.5.5-darwin-arm64.tar.gz"
+      sha256 "ee6d846e74d0704b59676481a0ef39728258949079a25969a24f7ead995316aa"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.5.4/keepmesane-v0.5.4-darwin-x64.tar.gz"
-      sha256 "ccce13d0a80ee2a306b3f34869a5e126fa69272de954f35bca5c8e750d23d4a5"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.5.5/keepmesane-v0.5.5-darwin-x64.tar.gz"
+      sha256 "974142815fa31a2bcaeff5ec6f89f79a0b4ee11bcc0e4715bda0727565c8d5ad"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.5.4/keepmesane-v0.5.4-linux-arm64.tar.gz"
-      sha256 "8c800a74c4047153d55e311c08144eefd9884416af7dd495c6e762dd6d6ac596"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.5.5/keepmesane-v0.5.5-linux-arm64.tar.gz"
+      sha256 "25422a91737da04b8ddda169757d683087093c08f26336376c5c8bde212269b3"
     else
-      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.5.4/keepmesane-v0.5.4-linux-amd64.tar.gz"
-      sha256 "0ced515afcce072e2be30dc839093631250615d712235d266475d4d941dbcf95"
+      url "https://pub-6960894e747c4eacaf9e78494e0c9286.r2.dev/keepmesane/v0.5.5/keepmesane-v0.5.5-linux-amd64.tar.gz"
+      sha256 "45e063c90818895ac32514ca91679275e11e56ac21f7a7cfe0dfadbc2b0af137"
     end
   end
 
